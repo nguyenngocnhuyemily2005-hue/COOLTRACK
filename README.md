@@ -336,9 +336,7 @@ Persistence was evaluated offline as a reference and was not deployed in the liv
 The predicted temperature difference is calculated as:
 
 $$
-\Delta T_{\mathrm{predicted}}
-=
-|\hat{T}_{1,t+1}-\hat{T}_{2,t+1}|
+\Delta T_{\mathrm{predicted}} = \left|\hat{T}_{1,t+1}-\hat{T}_{2,t+1}\right|
 $$
 
 The dashboard compares this difference with a user-defined threshold.
