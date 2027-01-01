@@ -277,15 +277,15 @@ COOLTRACK uses lightweight ridge regression to forecast the next temperature mea
 
 The input vector at sample \(t\) consists of four measured variables:
 
-\[
+$$
 x_t = [T_{1,t}, RH_{1,t}, T_{2,t}, RH_{2,t}]
-\]
+$$
 
 The prediction targets are the two temperatures at the next sample:
 
-\[
+$$
 y_{t+1} = [T_{1,t+1}, T_{2,t+1}]
-\]
+$$
 
 Since the nominal sampling period is three seconds, this represents a nominal three-second-ahead prediction.
 
@@ -335,11 +335,11 @@ Persistence was evaluated offline as a reference and was not deployed in the liv
 
 The predicted temperature difference is calculated as:
 
-\[
+$$
 \Delta T_{\mathrm{predicted}}
 =
 |\hat{T}_{1,t+1}-\hat{T}_{2,t+1}|
-\]
+$$
 
 The dashboard compares this difference with a user-defined threshold.
 
@@ -437,10 +437,10 @@ An additional extended operation experiment was conducted on December 30, 2026.
 
 The recorded sequence coverage is calculated as:
 
-\[
+$$
 \frac{17727}{17768}\times100
 \approx99.77\%
-\]
+$$
 
 The recorded measurements demonstrate sampling behavior consistent with the nominal three-second period.
 
@@ -505,10 +505,10 @@ A dashboard snapshot during extended operation reported a combined model fitting
 
 Relative to the nominal sampling period:
 
-\[
+$$
 \frac{6.59}{3000}\times100
 \approx0.22\%
-\]
+$$
 
 This suggests that the model computation was lightweight relative to the sampling period under the observed conditions.
 
